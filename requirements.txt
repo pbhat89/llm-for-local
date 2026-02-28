@@ -1,0 +1,24 @@
+# Core
+transformers>=4.40.0
+huggingface_hub>=0.22.0
+torch>=2.2.0          # CPU build is fine; install CUDA build for GPU experiments
+
+# Experiment 2 -- llama.cpp Python bindings
+# For GPU: CMAKE_ARGS="-DLLAMA_CUBLAS=on" pip install llama-cpp-python
+llama-cpp-python>=0.2.0
+
+# Experiment 3 -- Ollama
+ollama>=0.2.0
+requests>=2.31.0
+
+# Experiment 4 -- LitGPT
+litgpt>=0.4.0
+
+# Notebook
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Utilities
+numpy>=1.26.0
+pandas>=2.2.0
+tqdm>=4.66.0
